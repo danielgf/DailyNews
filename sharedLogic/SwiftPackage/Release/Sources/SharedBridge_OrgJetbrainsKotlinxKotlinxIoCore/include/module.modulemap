@@ -1,0 +1,5 @@
+module "SharedBridge_OrgJetbrainsKotlinxKotlinxIoCore" {
+    umbrella "."
+    export *
+    link "OrgJetbrainsKotlinxKotlinxIoCore"
+}

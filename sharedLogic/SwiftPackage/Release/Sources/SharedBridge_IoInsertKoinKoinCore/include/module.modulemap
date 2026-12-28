@@ -1,0 +1,5 @@
+module "SharedBridge_IoInsertKoinKoinCore" {
+    umbrella "."
+    export *
+    link "IoInsertKoinKoinCore"
+}
