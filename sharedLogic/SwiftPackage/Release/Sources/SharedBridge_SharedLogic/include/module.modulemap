@@ -1,5 +1,0 @@
-module "SharedBridge_SharedLogic" {
-    umbrella "."
-    export *
-    link "SharedLogic"
-}

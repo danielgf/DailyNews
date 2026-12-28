@@ -1,5 +1,0 @@
-module "SharedBridge_IoKtorKtorClientCore" {
-    umbrella "."
-    export *
-    link "IoKtorKtorClientCore"
-}
